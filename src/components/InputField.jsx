@@ -20,7 +20,6 @@ const InputField = ({
         className={`w-full px-0 py-2 bg-transparent border-0 border-b-2 text-gray-700 placeholder-gray-400 focus:outline-none focus:border-teal-600 ${
           error ? "border-red-500" : "border-gray-300"
         } text-sm`}
-        // Add these attributes to prevent auto-capitalization
         autoComplete="off"
         autoCapitalize="off"
         spellCheck="false"

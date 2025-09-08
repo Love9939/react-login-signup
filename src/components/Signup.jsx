@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import InputField from "./InputField";
 
-// Validation Functions
+
 const validations = {
   name: (value) => {
     if (!value.trim()) return "Name is required";
@@ -104,14 +104,14 @@ function Signup() {
   return (
     <div className="min-h-screen bg-gray-200 flex items-center justify-center px-4 py-8">
       <div className="bg-white rounded-lg shadow-lg w-full max-w-3xl overflow-hidden">
-        {/* Header */}
+        
         <div className="bg-teal-700 text-white py-6 px-8 text-center">
           <h1 className="text-2xl font-light tracking-wide">
             Create new Account
           </h1>
         </div>
 
-        {/* Form */}
+       
         <div className="px-8 py-12">
           <form onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
